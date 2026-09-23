@@ -1,30 +1,87 @@
-﻿# ⏱️ GrowTimer Pro — Growtopia Boost & Farm Timer
+# ⏱️ GrowTimer Pro — Growtopia Boost & Farm Timer Suite
 
 <p align="center">
   <img src="https://img.shields.io/badge/Growtopia-Utility-blue?style=for-the-badge" alt="Growtopia Utility" />
-  <img src="https://img.shields.io/badge/TailwindCSS-v3-38B2AC?style=for-the-badge&logo=tailwind-css" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/TailwindCSS-v3-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Storage-LocalStorage-F59E0B?style=for-the-badge" alt="LocalStorage" />
+  <img src="https://img.shields.io/badge/Audio-Web_Audio_API-10B981?style=for-the-badge" alt="Web Audio" />
+  <img src="https://img.shields.io/badge/Deploy-GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
 </p>
 
 <p align="center">
-  🌐 <strong>Live Website:</strong> <a href="https://olyxmintabansos-byte.github.io/timer-gt/" target="_blank">https://olyxmintabansos-byte.github.io/timer-gt/</a>
+  🌐 <strong>Live Playable Website:</strong><br>
+  👉 <a href="https://olyxmintabansos-byte.github.io/timer-gt/" target="_blank"><strong>https://olyxmintabansos-byte.github.io/timer-gt/</strong></a>
 </p>
 
-A modern, responsive, and ad-free timer suite for **Growtopia** players to track active potions, buffs, and farmable tree harvest schedules with audio alarms and multi-timer persistence.
+---
+
+> **Aplikasi Timer Multitasking & Pengingat Panen Pertanian Growtopia Bebas Iklan — Pantau Durasi Buff Potion, Jadwal Panen Pohon, Serta Dilengkapi Alarm Audio Web Audio API dan Penyimpanan Otomatis.**
+
+Dalam rutinitas farming dan trading di Growtopia, lupa waktu panen pohon atau kehilangan durasi aktif potion berharga (*Arroz con Pollo, Clover, Coffee*) dapat menurunkan efisiensi bermain. **GrowTimer Pro** menyediakan suite timer multi-slot yang terus berjalan di latar belakang bahkan saat tab ditutup.
 
 ---
 
-## ✨ Features
+## 📑 Daftar Isi
 
-- 🌾 **Potion & Boost Presets:** Instant 1-click timer for Arroz con Pollo (12h), Lucky Clover (30m), Coffee (30m), Songpyeon (30m), Spooky Potion (60m), and Fish Fry (60m).
-- 🌱 **Tree Harvest Presets:** Track Pepper Tree, Laser Grid, Chandelier, Fish Tank, Pinball, and Venus Guytrap.
-- ⏱️ **Live Multi-Timer:** Run multiple timers simultaneously with real-time countdowns and visual progress bars.
-- 💾 **Auto-Save State:** Active timers stay intact even if you refresh or close the tab (saved in `localStorage`).
-- 🔔 **Audio Alarm Chime:** Synthesized chime via Web Audio API when any timer completes.
-- 📱 **Mobile Optimized:** Clean dark UI styled with Tailwind CSS, fully responsive on smartphones and tablets.
+- [Fitur Utama](#-fitur-utama)
+- [Preset Bawaan](#-preset-bawaan)
+- [Struktur Folder](#-struktur-folder)
+- [Cara Menjalankan Secara Lokal](#-cara-menjalankan-secara-lokal)
+- [Lisensi & Atribusi](#-lisensi--atribusi)
 
 ---
 
-## 📝 License & Attribution
+## ✨ Fitur Utama
 
-© 2026 **Olyx**. Licensed under the [MIT License](LICENSE).
+- 🌾 **Preset Potion & Buff Populer:** Sekali klik untuk mengaktifkan timer durasi Arroz con Pollo (12 jam), Lucky Clover (30 menit), Coffee (30 menit), Songpyeon (30 menit), Spooky Potion (60 menit), dan Fish Fry (60 menit).
+- 🌱 **Preset Panen Pohon (*Tree Harvest*):** Hitung mundur otomatis untuk Pepper Tree, Laser Grid, Chandelier, Fish Tank, Pinball, dan Venus Guytrap.
+- ⏱️ **Multi-Timer Simultan:** Jalankan belasan timer secara bersamaan dengan progress bar animasi visual dan sisa waktu presisi detik.
+- 💾 **Persistensi LocalStorage:** Timer tidak akan hilang atau ter-reset jika halaman di-refresh atau peramban ditutup.
+- 🔔 **Sintesis Alarm Audio Mandiri:** Menghasilkan nada lonceng notifikasi merdu via Web Audio API tanpa membutuhkan file MP3 eksternal.
+- 📱 **Desain Gelap Responsif:** Dibangun dengan Tailwind CSS dan Lucide Icons, nyaman digunakan pada ponsel saat bermain game di PC.
+
+---
+
+## 🕒 Preset Bawaan
+
+| Kategori | Item / Preset | Durasi Standar |
+|---|---|:---:|
+| **Buff / Potion** | Arroz con Pollo | 12 Jam |
+| **Buff / Potion** | Lucky Clover | 30 Menit |
+| **Buff / Potion** | Coffee Buff | 30 Menit |
+| **Buff / Potion** | Spooky Potion | 60 Menit |
+| **Pohon Farmable** | Pepper Tree | 1 Hari 8 Jam |
+| **Pohon Farmable** | Laser Grid | 3 Hari 2 Jam |
+| **Pohon Farmable** | Chandelier | 7 Hari 4 Jam |
+
+---
+
+## 📁 Struktur Folder
+
+```text
+timer-gt/
+├── index.html          # Shell antarmuka multi-timer & preset cards
+├── script.js           # Engine hitung mundur, persistensi localStorage & audio chime
+├── style.css           # Styling kustom & tema gelap
+└── README.md           # Dokumentasi resmi
+```
+
+---
+
+## 🚀 Cara Menjalankan Secara Lokal
+
+1. **Clone repositori:**
+   ```bash
+   git clone https://github.com/olyxmintabansos-byte/timer-gt.git
+   cd timer-gt
+   ```
+2. **Buka di Browser:**
+   Buka file `index.html` langsung di browser Anda.
+
+---
+
+## 📝 Lisensi & Atribusi
+
+© 2026 **Olyx** ([@olyxmintabansos-byte](https://github.com/olyxmintabansos-byte)).  
+Dilisensikan di bawah naungan **[MIT License](LICENSE)**.
